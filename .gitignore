@@ -1,0 +1,10 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.py[cod]
+audio/.master_tmp.mp3
+export/.build/
+export/final.mp4
+visuals/scenes/*/segment.wav
+visuals/scenes/*/driven.mp4

@@ -1,0 +1,23 @@
+# 分镜表 — identity_tokens 禁止按镜修改，仅从 ../bible/character.yaml 引用
+
+target_duration_sec: 10
+audio_revision: 1
+
+shots:
+  - id: s01
+    dialogue: 人类啊，你的罐头呢？
+    visual_brief: 正面胸像，头微微歪，好奇表情，淡紫色马卡龙背景
+    motion_plan: jaw_only
+    duration_hint_sec: 2.5
+
+  - id: s02
+    dialogue: 我数三声——三。
+    visual_brief: 同一只猫，眯眼，喜剧面瘫，眼睛里一点点夸张高光
+    motion_plan: jaw_only
+    duration_hint_sec: 2.0
+
+  - id: s03
+    dialogue: 算了，我自己开挖掘机去。
+    visual_brief: 四分之三侧面，得意坏笑，一只爪子抬起像在比划
+    motion_plan: static
+    notes: 侧脸为主，弱同步降级 static，靠字幕与音效补表演

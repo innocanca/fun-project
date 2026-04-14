@@ -1,0 +1,26 @@
+{
+  "schema": "fun-project.edl.v1",
+  "audio_revision": 1,
+  "master_audio": "audio/master.wav",
+  "fps": 30,
+  "segments": [
+    {
+      "shot_id": "s01",
+      "text": "人类啊，你的罐头呢？",
+      "t_start": 0.0,
+      "t_end": 2.033
+    },
+    {
+      "shot_id": "s02",
+      "text": "我数三声——三。",
+      "t_start": 2.033,
+      "t_end": 3.66
+    },
+    {
+      "shot_id": "s03",
+      "text": "算了，我自己开挖掘机去。",
+      "t_start": 3.66,
+      "t_end": 7.32
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "shot_id": "s03",
+  "model": "replace-with-your-model-id",
+  "seed": 424244,
+  "steps": 30,
+  "reference_strength": 0.55,
+  "visual_brief_snapshot": "side three-quarter view, smug smile, paw raised like gesturing"
+}

@@ -1,0 +1,9 @@
+{
+  "shot_id": "s01",
+  "model": "replace-with-your-model-id",
+  "seed": 424242,
+  "steps": 30,
+  "reference_strength": 0.62,
+  "notes": "Full prompt = style_tokens + identity_tokens + visual_brief from script.yaml",
+  "visual_brief_snapshot": "front view, slight head tilt, curious expression, soft pastel purple background"
+}

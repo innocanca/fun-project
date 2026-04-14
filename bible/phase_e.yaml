@@ -1,0 +1,40 @@
+# Phase E：云端 Replicate（方案 B）
+# export REPLICATE_API_TOKEN=r8_...  或写入项目根 .env
+
+provider: replicate
+
+# sadtalker：单图 + 音频，偏「对口型人像」
+# seedance20：ByteDance Seedance 2.0，多模态参考（[Image1] / [Audio1]），偏「整段短视频生成」
+replicate_mode: seedance20
+
+# 模型 ID（可带版本 hash）
+replicate_model: "bytedance/seedance-2.0"
+
+# --- SadTalker 专用（replicate_mode: sadtalker 时生效）---
+replicate_input_extra:
+  still_mode: true
+  preprocess: full
+  expression_scale: 1.0
+  use_enhancer: false
+
+# --- Seedance 2.0 专用（replicate_mode: seedance20 时生效）---
+# 若 Replicate 返回 422，请到模型页 API 核对字段名，并修改下列 image/audio 相关键名。
+seedance:
+  image_input_key: "images"
+  image_as_list: true
+  audio_input_key: "audios"
+  audio_as_list: true
+  # duration：-1 表示由模型智能决定；也可填 4–15 的整数秒
+  params:
+    aspect_ratio: "9:16"
+    resolution: "720p"
+    duration: -1
+    fps: 24
+    generate_audio: false
+  # 若 duration 为 -1 且 API 不接受，可改 duration_policy 为 segment
+  duration_policy: segment
+  prompt_template: >-
+    二维插画橘猫角色，严格延续参考图 [Image1] 的画风、配色与五官特征。
+    角色对着镜头说中文，口型、停顿与情绪严格跟随参考音频 [Audio1]。
+    台词原文（必须一致）：「{dialogue}」
+    背景稳定、马卡龙淡色、轻微呼吸与眨眼，竖屏短视频构图，不要水印。

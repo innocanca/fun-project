@@ -1,0 +1,21 @@
+# 角色圣经 — 生成侧请整段复制 identity_tokens + style_tokens，勿改措辞（除非走圣经变更流程）
+
+project_name: demo-animal-short
+sync_level: weak
+sync_acceptance: >
+  下颌开合与轻微嘴部形变为主；允许约 100–200ms 级偏差。
+  侧脸/遮挡镜允许 static，由下镜节奏与字幕救场。
+
+# 固定外观（每镜 prompt 必须原样附加）
+identity_tokens: "同一只橘色虎斑猫，碧绿圆眼睛，粉色小鼻子，胸口有一撮白毛，眉毛很有戏，全片必须是同一只猫、同一套花纹"
+
+# 画风（与身份分开维护）
+style_tokens: "干净二维插画，柔和赛璐璐阴影，粗描边，马卡龙淡色背景，搞笑表情包气质，脸部细节清晰"
+
+negative_prompt: "水印、Logo、多余肢体、人手、低清晰度、换物种、花纹不一致、恐怖谷、血恐怖"
+
+# 参考 / LoRA（按你实际工具填写）
+reference:
+  master_image: bible/reference/master.png
+  lora: []
+  notes: Place approved master PNG at the path above.

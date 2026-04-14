@@ -1,0 +1,8 @@
+{
+  "shot_id": "s02",
+  "model": "replace-with-your-model-id",
+  "seed": 424243,
+  "steps": 30,
+  "reference_strength": 0.62,
+  "visual_brief_snapshot": "same character, narrowed eyes, comedic deadpan, tiny sparkles in eyes"
+}
